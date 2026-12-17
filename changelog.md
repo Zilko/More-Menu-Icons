@@ -1,3 +1,7 @@
+# v1.0.5
+
+* move slider to menu menu
+
 # v1.0.4
 
 * port

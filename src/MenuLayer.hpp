@@ -6,8 +6,6 @@ using namespace geode::prelude;
 
 class $modify(ProMenuLayer, MenuLayer) {
 
-    void onSlider(CCObject*);
-
     bool init();
 
 };

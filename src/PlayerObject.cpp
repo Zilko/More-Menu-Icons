@@ -2,7 +2,7 @@
 #include "PlayerObject.hpp"
 
 void ProPlayerObject::updateMenu(float dt, float deltaCount, bool videoOptionsOpen) {
-    m_shipRotation = getPosition();
+    m_lastPlayerPos = getPosition();
 
     updateInternalActions(dt);
     update(dt * 60.f);
@@ -61,7 +61,7 @@ void ProPlayerObject::tryJump(bool isDestroyingPlayer) {
         chance = -1.f;
 
     static_cast<float>(rand()) / RAND_MAX <= chance && (
-        m_isOnGround2
+        m_touchingGround
         || m_isShip
         || m_isBird
         || m_isDart
